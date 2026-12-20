@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогодние хиты для кондитерской</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #fff;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #ffd700, #ff6b6b, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitle {
+            text-align: center;
+            color: #a0a0c0;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        .snow { text-align: center; font-size: 2rem; margin-bottom: 30px; }
+        .song-list { list-style: none; }
+        .song-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        .song-item:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateX(5px);
+            border-color: rgba(255,215,0,0.3);
+        }
+        .song-info { flex: 1; }
+        .song-artist { font-size: 0.85rem; color: #8888aa; margin-bottom: 4px; }
+        .song-title { font-size: 1.05rem; font-weight: 600; }
+        .song-num {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #ffd700;
+            margin-right: 15px;
+            min-width: 30px;
+        }
+        .btn-group { display: flex; gap: 8px; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: transform 0.2s;
+        }
+        .btn:hover { transform: scale(1.15); }
+        .btn-spotify { background: #1DB954; color: #fff; }
+        .btn-youtube { background: #FF0000; color: #fff; }
+        .btn-apple { background: #FA5868; color: #fff; }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 1.5rem; }
+            .song-item { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .btn-group { align-self: flex-end; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="snow">❄️ 🎄 🎁 ❄️ 🎄 🎁</div>
+        <h1>Новогодние хиты для кондитерской</h1>
+        <p class="subtitle">20 ритмичных треков с чётким битом — идеальный фон для праздничного сезона</p>
+
+        <ul class="song-list">
+            <li class="song-item">
+                <span class="song-num">1</span>
+                <div class="song-info">
+                    <div class="song-artist">Betsy, Ded M</div>
+                    <div class="song-title">Под Новый год</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/album/2t8gTxtVYMROjRbxnOpIHR" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-apple" href="https://music.apple.com/us/album/1856999668" target="_blank" title="Apple Music">🎵</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">2</span>
+                <div class="song-info">
+                    <div class="song-artist">Дискотека Авария</div>
+                    <div class="song-title">Новогодняя</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Дискотека%20Авария%20Новогодняя" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Дискотека+Авария+Новогодняя" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">3</span>
+                <div class="song-info">
+                    <div class="song-artist">Блестящие</div>
+                    <div class="song-title">Хлопушки (Новогодняя песня)</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/track/0rxAJOBWLr77ijE0xpfbHI" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/watch?v=9aBtrbSJxdk" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">4</span>
+                <div class="song-info">
+                    <div class="song-artist">Руки Вверх!</div>
+                    <div class="song-title">С Новым годом (молодыми)</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Руки%20Вверх%20С%20Новым%20годом" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Руки+Вверх+С+Новым+годом+молодыми" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">5</span>
+                <div class="song-info">
+                    <div class="song-artist">GAYAZOV$ BROTHER$</div>
+                    <div class="song-title">Синий иней</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/GAYAZOV%20BROTHERS%20Синий%20иней" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-apple" href="https://music.apple.com/gb/album/1607847204" target="_blank" title="Apple Music">🎵</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">6</span>
+                <div class="song-info">
+                    <div class="song-artist">Дайкири</div>
+                    <div class="song-title">Снежинка</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Дайкири%20Снежинка" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Дайкири+Снежинка" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">7</span>
+                <div class="song-info">
+                    <div class="song-artist">Zivert, LYRIQ</div>
+                    <div class="song-title">Кабы не было зимы</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Zivert%20Кабы%20не%20было%20зимы" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-apple" href="https://music.apple.com/uz/album/1594604491" target="_blank" title="Apple Music">🎵</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">8</span>
+                <div class="song-info">
+                    <div class="song-artist">DAVA, Милана Хаметова</div>
+                    <div class="song-title">Один дома</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/DAVA%20Один%20дома" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=DAVA+Один+дома" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">9</span>
+                <div class="song-info">
+                    <div class="song-artist">The Hatters</div>
+                    <div class="song-title">Выходи играть в снежки</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/The%20Hatters%20Выходи%20играть%20в%20снежки" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=The+Hatters+Выходи+играть+в+снежки" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">10</span>
+                <div class="song-info">
+                    <div class="song-artist">ST</div>
+                    <div class="song-title">Новогодняя</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/ST%20Новогодняя" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=ST+Новогодняя" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">11</span>
+                <div class="song-info">
+                    <div class="song-artist">КРАШ</div>
+                    <div class="song-title">Зима холода</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/КРАШ%20Зима%20холода" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=КРАШ+Зима+холода" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">12</span>
+                <div class="song-info">
+                    <div class="song-artist">Стекловата</div>
+                    <div class="song-title">Новый год</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Стекловата%20Новый%20год" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Стекловата+Новый+год" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">13</span>
+                <div class="song-info">
+                    <div class="song-artist">Нюша</div>
+                    <div class="song-title">Это Новый год</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Нюша%20Это%20Новый%20год" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Нюша+Это+Новый+год" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">14</span>
+                <div class="song-info">
+                    <div class="song-artist">Чай вдвоём</div>
+                    <div class="song-title">Новогодний поцелуй</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Чай%20вдвоём%20Новогодний%20поцелуй" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Чай+вдвоём+Новогодний+поцелуй" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">15</span>
+                <div class="song-info">
+                    <div class="song-artist">Натали</div>
+                    <div class="song-title">Новогодняя</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Натали%20Новогодняя" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Натали+Новогодняя" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">16</span>
+                <div class="song-info">
+                    <div class="song-artist">Иванушки International</div>
+                    <div class="song-title">Снегири</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Иванушки%20International%20Снегири" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Иванушки+International+Снегири" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">17</span>
+                <div class="song-info">
+                    <div class="song-artist">Гости из будущего</div>
+                    <div class="song-title">Зима в сердце</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Гости%20из%20будущего%20Зима%20в%20сердце" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Гости+из+будущего+Зима+в+сердце" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">18</span>
+                <div class="song-info">
+                    <div class="song-artist">Задонская, TANCUI, HitBeat</div>
+                    <div class="song-title">С Новым годом</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Задонская%20С%20Новым%20годом" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Задонская+С+Новым+годом" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">19</span>
+                <div class="song-info">
+                    <div class="song-artist">Dabro</div>
+                    <div class="song-title">С Новым годом</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Dabro%20С%20Новым%20годом" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Dabro+С+Новым+годом" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+            <li class="song-item">
+                <span class="song-num">20</span>
+                <div class="song-info">
+                    <div class="song-artist">Виолетта, Андрей Садо</div>
+                    <div class="song-title">Праздник к нам приходит (ремикс)</div>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-spotify" href="https://open.spotify.com/search/Виолетта%20Праздник%20к%20нам%20приходит" target="_blank" title="Spotify">♫</a>
+                    <a class="btn btn-youtube" href="https://www.youtube.com/results?search_query=Виолетта+Праздник+к+нам+приходит+ремикс" target="_blank" title="YouTube">▶</a>
+                </div>
+            </li>
+        </ul>
+
+        <p class="footer">Скачайте треки через Spotify Premium, Apple Music или YouTube Music — все три поддерживают офлайн-загрузку. 🎄</p>
+    </div>
+</body>
+</html>   
